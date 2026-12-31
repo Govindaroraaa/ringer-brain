@@ -1,0 +1,18 @@
+{
+  "ref": {
+    "source": "yt-ringer",
+    "id": "watch?v=Vq4w8JAWjtE&lc=UgzB0VfL-vMxOn1Wcgl4AaABAg"
+  },
+  "permalink": "https://www.youtube.com/watch?v=Vq4w8JAWjtE&lc=UgzB0VfL-vMxOn1Wcgl4AaABAg",
+  "ts": "2026-12-26T00:00:00.000Z",
+  "author": "@tanviguptastudio",
+  "text": "One piece that feels missing is the real cost behind these automations—API/token bills, tool upkeep when interfaces break, occasional hallucinations, and the security trade-offs of giving agents access to WhatsApp, inboxes, or ad accounts.\nIt would have been super helpful to hear the cost side too—ongoing compute/subscription spend, debugging time, and privacy/access risks. \"Unlimited employees\" still needs real oversight.\nWould love to see the unit economics behind it: monthly stack costs, error rates on client-facing replies, and how much human QA is still required before scaling.",
+  "meta": {
+    "platform": "youtube",
+    "order": "2026-12-17T15:39:04.000Z#Vq4w8JAWjtE#c00033",
+    "kind": "comment",
+    "videoId": "Vq4w8JAWjtE",
+    "likes": 5,
+    "videoTitle": "Build A Million-Dollar Business Using AI Agents & Automations | Vaibhav Sisinty | FO602 Raj Shamani"
+  }
+}
