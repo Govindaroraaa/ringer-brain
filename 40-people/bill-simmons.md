@@ -23,3 +23,4 @@
 - A longtime fan reports following Bill Simmons since he had his own blog, before his ESPN days. [src](https://www.youtube.com/watch?v=pMxWGinCNGg&lc=UgxQpbcxfEopgZHACQJ4AaABAg) <!-- fact:f_2d3fdecb0788 kind:fact -->
 - A viewer says Bill Simmons includes his children in his podcasts, with Zoe having her own segment aimed at younger listeners. [src](https://www.youtube.com/watch?v=pMxWGinCNGg&lc=UgzsYYqlRDQavI07mvd4AaABAg) <!-- fact:f_bd578a1d20b6 kind:fact -->
 - Commenters describe Bill Simmons as friends with Jimmy Kimmel. [src](https://www.youtube.com/watch?v=pMxWGinCNGg&lc=UgzxNXljVMLiLRHNw9R4AaABAg.AH0sbkQVtOpAH1i5Eat7KM) [src](https://www.youtube.com/watch?v=pMxWGinCNGg&lc=UgwX34j5zJOJWlG_wwp4AaABAg.AH0rLb0gMwnAH23nAOqTiZ) <!-- fact:f_7fa980b918f4 kind:fact -->
+- As of February 2020, Bill Simmons was described as being with both HBO and The Ringer. [src](https://www.youtube.com/watch?v=EhFrWhXQZkY) <!-- fact:f_5de053f3efa0 kind:fact -->
