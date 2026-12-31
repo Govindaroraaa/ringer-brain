@@ -1,0 +1,6 @@
+# Podcast Deals
+
+## Facts
+- In August 2024, Alex Cooper signed a $125 million multiyear deal with SiriusXM, covering exclusive advertising and distribution rights for Call Her Daddy and the Unwell Network. Spotify had chosen not to renew Cooper's 2021 three-year, $60 million deal. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/ringer/data/docs/business/2024-08-thewrap-alex-cooper-siriusxm-125m.txt) <!-- fact:f_24fd24139e51 kind:fact -->
+- In August 2025, Amazon split up Wondery, which it had bought for about $300 million, laying off about 110 employees. CEO Jen Sargent left, narrative shows moved to Audible and celebrity-hosted shows to a new Creator Services team. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/ringer/data/docs/business/2025-08-engadget-amazon-splits-wondery.txt) <!-- fact:f_23c0113f4822 kind:fact -->
+- In December 2025, Netflix and Barstool Sports agreed a multiyear exclusive video deal for Pardon My Take, The Ryen Russillo Podcast and Spittin' Chiclets, starting in early 2026. Audio remains available everywhere. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/ringer/data/docs/business/2025-12-netflix-tudum-barstool-video-podcast-deal.txt) <!-- fact:f_a86053b3ecaf kind:fact -->
