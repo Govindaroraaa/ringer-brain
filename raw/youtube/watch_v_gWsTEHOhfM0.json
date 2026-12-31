@@ -1,0 +1,19 @@
+{
+  "ref": {
+    "source": "yt-ringer",
+    "id": "watch?v=gWsTEHOhfM0"
+  },
+  "permalink": "https://www.youtube.com/watch?v=gWsTEHOhfM0",
+  "ts": "2026-11-18T12:07:37.000Z",
+  "author": "Hustle Audit",
+  "text": "The Spotify For Podcasters Monetization Audit: Who Actually Gets Paid\n\nToday we're investigating how Spotify actually pays podcasters. We map the full monetization stack: free hosting from Anchor (which Spotify bought in 2019, reportedly for around $150M, then rebranded to Spotify for Podcasters in 2023 and later Spotify for Creators), the Spotify Audience Network (SPAN) ad marketplace and paid podcast subscriptions opened to creators in 2021, and the headline act, the Spotify Partner Program, launched January 2, 2025 in the US, UK, Canada, and Australia and since expanded to more countries. We break down the eligibility gates (originally thousands of listeners, tens of thousands of consumption hours, and a dozen episodes, later loosened to roughly 1,000 engaged listeners, 2,000 consumption hours, and 3 episodes, but you generally must host on Spotify), the revenue mechanics (about a 50% share of free-tier ad revenue, plus Premium watch-time pay that requires at least one ad break inserted in a video episode), and the money: Spotify said it paid over $100M to podcasters in Q1 2025 as video podcast consumption rose nearly 40% year over year. The honest take on why, despite real and growing tools, most shows still earn almost nothing. Distinct from our podcaster-income, podcast-ad-CPM, and Bandcamp-versus-Spotify audits, this one is Spotify's podcast monetization tools specifically.",
+  "meta": {
+    "platform": "youtube",
+    "order": "2026-11-18T12:07:37.000Z#gWsTEHOhfM0",
+    "url": "https://www.youtube.com/watch?v=gWsTEHOhfM0",
+    "channel": "Hustle Audit",
+    "channelId": "UCIBAb7CgOPuvcDuu3ZJzY-Q",
+    "views": 38,
+    "durationSec": 390
+  }
+}
