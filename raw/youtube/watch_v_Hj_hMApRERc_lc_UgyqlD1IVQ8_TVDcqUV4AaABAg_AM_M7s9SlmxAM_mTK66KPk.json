@@ -1,0 +1,19 @@
+{
+  "ref": {
+    "source": "yt-ringer",
+    "id": "watch?v=Hj_hMApRERc&lc=UgyqlD1IVQ8_TVDcqUV4AaABAg.AM_M7s9SlmxAM_mTK66KPk"
+  },
+  "permalink": "https://www.youtube.com/watch?v=Hj_hMApRERc&lc=UgyqlD1IVQ8_TVDcqUV4AaABAg.AM_M7s9SlmxAM_mTK66KPk",
+  "ts": "2026-01-01T00:00:00.000Z",
+  "author": "@Libsyn",
+  "text": "Actually, I'm looking at your podcast on YouTube now, and it looks like you might have the Libsyn YouTube feature going along with the RSS Integration that is just through YouTube. That is what is creating your duplicate uploads. Your podcast playlist is already tied to the rss ingest feature you connected inside YouTube, so unless you are creating custom artwork, you may want to just turn off the libsyn youtube destination inside the dashboard.",
+  "meta": {
+    "platform": "youtube",
+    "order": "2024-08-01T08:52:14.000Z#Hj_hMApRERc#c00004",
+    "kind": "comment",
+    "videoId": "Hj_hMApRERc",
+    "likes": 0,
+    "replyTo": "UgyqlD1IVQ8_TVDcqUV4AaABAg.AM_M7s9SlmxAM_lmZSVk2j",
+    "videoTitle": "How to Get Your Video Podcast on YouTube (and Spotify!)"
+  }
+}

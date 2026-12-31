@@ -1,0 +1,19 @@
+{
+  "ref": {
+    "source": "yt-ringer",
+    "id": "watch?v=Hj_hMApRERc&lc=UgyqlD1IVQ8_TVDcqUV4AaABAg.AM_M7s9SlmxAM_lmZSVk2j"
+  },
+  "permalink": "https://www.youtube.com/watch?v=Hj_hMApRERc&lc=UgyqlD1IVQ8_TVDcqUV4AaABAg.AM_M7s9SlmxAM_lmZSVk2j",
+  "ts": "2026-01-01T00:00:00.000Z",
+  "author": "@Libsyn",
+  "text": "Hey there! So as of right now, the workflow we outlined in the video is still the same. If you are publishing a video version of your podcast (meaning that it is full live action video- not just a still image with audio), I would turn off the YouTube feature in Libsyn as you are already manually uploading your video version to youtube. Having both creates redundancy in the eyes of the algorithm. The feature we outlined in the live, where you have an mp3 (so no video version at all) you connect to YouTube, and your audio file is transformed into a video with custom show art-- that works best for podcasts that currently do not have a video version but still want to be found on YouTube. I hope that makes sense and let me know if you have any more questions related to this workflow.",
+  "meta": {
+    "platform": "youtube",
+    "order": "2024-08-01T08:52:14.000Z#Hj_hMApRERc#c00003",
+    "kind": "comment",
+    "videoId": "Hj_hMApRERc",
+    "likes": 0,
+    "replyTo": "UgyqlD1IVQ8_TVDcqUV4AaABAg",
+    "videoTitle": "How to Get Your Video Podcast on YouTube (and Spotify!)"
+  }
+}

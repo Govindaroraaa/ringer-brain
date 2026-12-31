@@ -1,0 +1,19 @@
+{
+  "ref": {
+    "source": "yt-ringer",
+    "id": "watch?v=nvmqowo3Lf0&lc=Ugx6zW6qQCjGy6dCfJZ4AaABAg.AV96hHVIV-eAVG9OEH8QN-"
+  },
+  "permalink": "https://www.youtube.com/watch?v=nvmqowo3Lf0&lc=Ugx6zW6qQCjGy6dCfJZ4AaABAg.AV96hHVIV-eAVG9OEH8QN-",
+  "ts": "2026-05-01T00:00:00.000Z",
+  "author": "@psscreativemedia",
+  "text": "Hey! The blurry/low-quality issue after editing is almost always an export settings problem rather than the camera itself! For the ZV1-F, make sure you're recording in 4K (go to Menu → Shooting → Movie → File Format → XAVC S 4K) and set your record setting to 4K 30p at the highest bitrate available. Then when you export from your editing software, make sure you're exporting at 1080p or 4K with a high bitrate. In CapCut or Premiere, use at least 20-50 Mbps on export.",
+  "meta": {
+    "platform": "youtube",
+    "order": "2025-01-26T12:46:11.000Z#nvmqowo3Lf0#c00001",
+    "kind": "comment",
+    "videoId": "nvmqowo3Lf0",
+    "likes": 0,
+    "replyTo": "Ugx6zW6qQCjGy6dCfJZ4AaABAg",
+    "videoTitle": "Video Podcasting 101 - Uploading to Spotify, YouTube Strategy and Best Sony Cameras"
+  }
+}
