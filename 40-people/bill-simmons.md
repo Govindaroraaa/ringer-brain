@@ -7,3 +7,5 @@
 - As of December 2026, Bill Simmons has renewed his relationship with Spotify, according to Eric Jackson. [src](https://www.youtube.com/watch?v=UgFHDywA210) <!-- fact:f_184b0eb6319a kind:fact -->
 - Bill Simmons re-signed with Spotify in early 2025. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/ringer/data/docs/business/2025-03-frontofficesports-zach-lowe-joins-ringer.txt) <!-- fact:f_7505fd962c6a kind:fact -->
 - As of March 2025, Bill Simmons was founder of The Ringer and Spotify's Head of Talk Strategy. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/ringer/data/docs/business/2025-03-spotify-newsroom-simmons-five-years-ringer.txt) <!-- fact:f_1ca7ca6f79a6 kind:fact -->
+- As of June 2023, Bill Simmons was reported to be Spotify's head of podcast innovation and monetization. [src](https://www.youtube.com/watch?v=qRt63zr4rHY) <!-- fact:f_0eea19e7ee68 kind:fact -->
+- Bill Simmons publicly called Prince Harry and Meghan "grifters" after their partnership with Spotify ended (reported June 2023). [src](https://www.youtube.com/watch?v=qRt63zr4rHY) <!-- fact:f_bcc42bfc74c1 kind:fact -->
