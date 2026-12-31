@@ -13,3 +13,4 @@
 - Spotify acquired The Ringer, Bill Simmons' sports and culture site, in 2020 for over $200 million (as reported by News Tide, June 2023). [src](https://www.youtube.com/watch?v=qRt63zr4rHY) <!-- fact:f_18fd3c0bccbd kind:fact -->
 - According to a commenter, Spotify owns The Ringer and pays Bill Simmons to run it, and Spotify and Netflix worked out a deal. [src](https://www.youtube.com/watch?v=rO8HJFr71wA&lc=UgwqoEwlp2hsTzPjozl4AaABAg.AOVYO0o_DYsAOWU_i3cvNo) <!-- fact:f_a5943c3b80f6 kind:fact -->
 - Spotify acquired 100% of Bill Simmons Media Group, LLC ("The Ringer") on March 6, 2020. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/ringer/data/docs/business/2020-10-sec-spotify-6k-q3-2020-ringer-acquisition-note.txt) <!-- fact:f_bb811bf0ebf0 kind:fact -->
+- In February 2020, Spotify was reported to be planning to buy The Ringer. [src](https://www.youtube.com/watch?v=9eiNTSNCF6s) <!-- fact:f_3b0cbdd25aae kind:fact -->
