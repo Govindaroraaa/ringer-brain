@@ -14,3 +14,4 @@
 - Raj Shamani's book 'Build, Don't Talk' is promoted as available to order in English and Hindi. [src](https://www.youtube.com/watch?v=7zHqaTlZHU4) <!-- fact:f_a5e25ae5d0dd kind:fact -->
 - Raj Shamani's channel published a Figuring Out episode (FO469) with guest Varun Limaye on 2026-02-10, titled "How to Think, Build & Grow a Startup - Skills & AI Advantage". [src](https://www.youtube.com/watch?v=J2GKwMI_J_I) <!-- fact:f_17fe80a64495 kind:fact -->
 - The description of Figuring Out episode FO469 (2026-02-10) promotes Mesa School of Business and the book "Build, Don't Talk", offered in English and Hindi. [src](https://www.youtube.com/watch?v=J2GKwMI_J_I) <!-- fact:f_c67bf6e51b7a kind:fact -->
+- Raj Shamani hosted a podcast episode with guest Varun Limaye, as described by viewer comments on the YouTube video J2GKwMI_J_I. [src](https://www.youtube.com/watch?v=J2GKwMI_J_I&lc=UgyLO0tz4d57_Gxodnp4AaABAg) <!-- fact:f_40ae020ace7f kind:fact -->
