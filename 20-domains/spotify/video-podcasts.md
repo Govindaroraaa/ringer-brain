@@ -1,0 +1,6 @@
+# Video Podcasts
+
+## Facts
+- The Spotify Partner Program, launched in January 2025, pays qualifying creators based on Premium user engagement; Spotify's creator and podcaster payouts, including ad revenue, passed $100 million in Q1 2025. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/ringer/data/docs/business/2025-04-tubefilter-spotify-q1-partner-program-100m.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/ringer/data/docs/business/2025-11-techcrunch-spotify-half-million-video-podcasts.txt) <!-- fact:f_b7f3eefa1340 kind:fact -->
+- As of Spotify's Q3 2025 report, its video podcast catalog was nearly 500,000 shows, more than 390 million users had streamed one (up 54% year over year), and video podcast consumption was up more than 80% since the Partner Program launched. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/ringer/data/docs/business/2025-11-techcrunch-spotify-half-million-video-podcasts.txt) <!-- fact:f_c6375bf6ed66 kind:fact -->
+- In Q3 2026 Spotify said the Partner Program would expand to more than 35 new markets that fall, including Italy, Spain, Brazil, Mexico and Colombia. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/ringer/data/docs/business/2026-10-spotify-newsroom-q3-2026-earnings.txt) <!-- fact:f_4da9fa06acef kind:commitment -->
