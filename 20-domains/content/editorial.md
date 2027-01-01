@@ -1,0 +1,8 @@
+# Editorial
+
+## Facts
+- As of 2026-11-05, The Ringer's NBA player rankings had the Orlando Magic's Paolo at 32nd, Franz at 42nd, Bane at 49th and Suggs at 87th, according to a Reddit post. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/ringer/data/docs/reddit/nba-1xoq4kt.txt) <!-- fact:f_c5a7f5301f6e kind:fact -->
+- The Ringer's Top 100 NBA player rankings (theringer.com/nba-ranked/top-100) were updated around 2026-11-20, with Scottie at No. 14 and Kawhi at No. 16. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/ringer/data/docs/reddit/torontoraptors-1y1a9ve.txt) <!-- fact:f_118f10a9f6e1 kind:fact -->
+- As of 2026-11-20, three Washington Wizards players were in The Ringer's Top 100 NBA rankings. A commenter listed them as AD at 33, Trae at 72 and 'Ky' at 100. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/ringer/data/docs/reddit/washingtonwizards-1y158yc.txt) <!-- fact:f_ed40d6cbc559 kind:fact -->
+- The Ringer published its midseason NFL Power Rankings on 2026-11-13. Reddit discussion indicates the Bears and Jaguars were ranked ahead of the 49ers. [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/ringer/data/docs/reddit/nfl-1xwljdf.txt) <!-- fact:f_3b40b9e710a9 kind:fact -->
+- The Ringer publishes weekly NFL 'Winners and Losers' articles, including editions for Week 8 (2026-11-02) and Week 11 (2026-11-23). [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/ringer/data/docs/reddit/nfl-1xlrgdn.txt) [src](file:///Users/govindarora/Documents/OSN/brain/gtm-apps/brains/ringer/data/docs/reddit/nfl-1y3enlt.txt) <!-- fact:f_b4b32c9153dc kind:fact -->
